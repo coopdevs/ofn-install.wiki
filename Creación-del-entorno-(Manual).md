@@ -1,5 +1,7 @@
 1. Lo primero será crear el fichero de configuración de LXC asegurando el network bridge para obtener una IP con la que poder ejecutar el Ansible.
+
 Para conocer el network bridge de tu pc puedes ejecutar: 
+
 ```sh
 :~$ ifconfig -a
 enp2s0    Link encap:Ethernet  direcciónHW fc:aa:14:09:3b:c8  
@@ -29,24 +31,32 @@ lxcbr0    Link encap:Ethernet  direcciónHW 00:16:3e:00:00:00
           colisiones:0 long.colaTX:1000 
           Bytes RX:47150 (47.1 KB)  TX bytes:207526 (207.5 KB)
 ```
+
 También podemos ejecutar el comando brctl show:
+
 ```sh
 :~$  brctl show
 bridge name	bridge id		STP enabled	interfaces
 lxcbr0		8000.00163e000000	no		vethUPQ68R
 ```
+
 Dónde queda más claro el bridge que estamos usando.
  
 2. Crea el fichero de configuración para lxc, donde definiremos el network bridge y configuraremos el mount de la carpeta del proyecto:
+
 Se suele situar en lxc/config/ubuntu.name-container.conf.
+
 Ejemplo:
+
 ```sh
 # Network configuration
 lxc.network.type = veth
 lxc.network.flags = up
 lxc.network.link = lxcbr0
 ``` 
+
 Debes modificar las siguientes rutas y atributos:
+
 ```sh
 # Network configuration
 lxc.network.type = veth
@@ -55,17 +65,20 @@ lxc.network.link = {$network_link}
 ``` 
  
 Donde:
-{$network_link} = Network bridge name. En ubuntu suele ser lxcbr0
+
+`{$network_link}` = Network bridge name. En ubuntu suele ser lxcbr0
  
 3. Crear container con la release trusty de Ubuntu:
 `sudo lxc-create -n ofn-dev -f lxc/config/ubuntu.ofn.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty`
- 
-lxc-create → Genera un nuevo container con los parámetros indicados
--n → Nombre del container
--f → Fichero de configuración de lxc. Generado en el paso anterior
--t → Template usado para el SO del container. Para esta app usaremos el de ubuntu.
--- → Argumento para funcionalidad en concreto. Ej.: arg1 -- arg_to_arg1
---release → Indicamos la release del SO si queremos. Para este caso la release 14.04 o trusty
+
+|      |  |
+| :------- | :---- |
+| lxc-create | Genera un nuevo container con los parámetros indicados |
+| -n    | Nombre del container   |
+| -f     | Fichero de configuración de lxc. Generado en el paso anterior    | 
+| -t     | Template usado para el SO del container. Para esta app usaremos el de ubuntu.    | 
+| --     | Argumento para funcionalidad en concreto. Ej.: arg1 -- arg_to_arg1    | 
+| --release     | Indicamos la release del SO si queremos. Para este caso la release 14.04 o trusty    | 
  
 Si todo va bien, debe devolver algo parecido a esto:
 ```sh
@@ -74,14 +87,18 @@ Si todo va bien, debe devolver algo parecido a esto:
 # Use the 'sudo' command to run tasks as root in the container.
 ##
 ``` 
+
 Es el usuario y contraseña que se generan por defecto en los containers de lxc. El nombre es ubuntu para la release de ubuntu.
  
 4. Arrancar el container:
+
 `sudo lxc-start -n ofn-dev`
  
  
 5. Comprobar si el container tiene IP con:  `sudo lxc-ls -f`
+
 Debería mostrar algo así:
+
 ```sh
 NAME             STATE   AUTOSTART GROUPS IPV4      IPV6 
 ofn-dev          RUNNING 0         -      10.0.3.94 -    
@@ -192,5 +209,3 @@ Ya tenemos el container con acceso libre con el usuario openfoodnetwork y root. 
 o
 `ssh root@local.ofn.org`
 y listando los ficheros y directorios de la raíz del usuario openfoodnetwork veremos que tenemos la carpeta openfoodnetwork/ que es un reflejo de la carpeta de nuestro proyecto.
-
-
