@@ -2,8 +2,8 @@
 
 Primero debemos clonar los repositorios necesarios para trabajar:
 
-`git clone https://github.com/coopdevs/ofn-install.git`
-`git clone https://github.com/openfoodfoundation/openfoodnetwork.git`
+```git clone https://github.com/coopdevs/ofn-install.git
+git clone https://github.com/openfoodfoundation/openfoodnetwork.git```
  
 Se deben clonar en la misma carpeta.
 
