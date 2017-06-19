@@ -69,9 +69,9 @@ Donde:
 `{$network_link}` = Network bridge name. En ubuntu suele ser lxcbr0
  
 3. Crear container con la release trusty de Ubuntu:
+
 `sudo lxc-create -n ofn-dev -f lxc/config/ubuntu.ofn.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty`
 
-|      |  |
 | :------- | :---- |
 | lxc-create | Genera un nuevo container con los parámetros indicados |
 | -n    | Nombre del container   |
@@ -209,3 +209,5 @@ Ya tenemos el container con acceso libre con el usuario openfoodnetwork y root. 
 o
 `ssh root@local.ofn.org`
 y listando los ficheros y directorios de la raíz del usuario openfoodnetwork veremos que tenemos la carpeta openfoodnetwork/ que es un reflejo de la carpeta de nuestro proyecto.
+
+
