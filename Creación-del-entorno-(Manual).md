@@ -72,6 +72,7 @@ Donde:
 
 `sudo lxc-create -n ofn-dev -f lxc/config/ubuntu.ofn.conf -t /usr/share/lxc/templates/lxc-ubuntu -- --release trusty`
 
+|      |  |
 | :------- | :---- |
 | lxc-create | Genera un nuevo container con los parámetros indicados |
 | -n    | Nombre del container   |
