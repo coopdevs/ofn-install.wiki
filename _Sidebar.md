@@ -1,9 +1,14 @@
-- [Home](https://github.com/coopdevs/ofn-install/wiki)
-- [Preparar instalación](https://github.com/coopdevs/ofn-install/wiki/Preparar-instalaci%C3%B3n)
-- Crear entorno
-    - [De forma manual](https://github.com/coopdevs/ofn-install/wiki/Creaci%C3%B3n-del-entorno-(Manual))
-    - [Automatización: create_container.sh](https://github.com/coopdevs/ofn-install/wiki/Creaci%C3%B3n-del-entorno-(Script))
-- Aprovisionamiento del entorno
-    - [De forma manual](https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Manual))
-    - [Automatización: provisioning.sh](https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Script))
-- [Levantar aplicación](https://github.com/coopdevs/ofn-install/wiki/Levantar-Aplicación)
+[[Home]]
+
+[[Preparar instalación]]
+
+**Crear entorno**
+
+* [[De forma manual|Creación del entorno (Manual)]]
+* [[Automatización: create_container.sh|Creación-del-entorno-(Script)]]
+
+**Aprovisionamiento del entorno**
+
+* [[De forma manual|Aprovisionamiento-(Manual)]]
+* [[Automatización: provisioning.sh|Aprovisionamiento-(Script)]]
+[[Levantar Aplicación]]
