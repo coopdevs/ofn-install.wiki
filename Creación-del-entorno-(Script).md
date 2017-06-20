@@ -1,4 +1,6 @@
- 
+Los scripts por ahora se encuentran en la rama `environments/development`
+***
+
 Entramos en el proyecto ofn-install. 
 
 `cd ofn-install`
