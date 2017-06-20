@@ -1,3 +1,5 @@
+Creación del entorno de forma manual
+--
 1. Lo primero será crear el fichero de configuración de LXC asegurando el network bridge para obtener una IP con la que poder ejecutar el Ansible.
 
 Para conocer el network bridge de tu pc puedes ejecutar: 
