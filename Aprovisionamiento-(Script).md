@@ -1,3 +1,6 @@
+Los scripts por ahora se encuentran en la rama [`environments/development`](https://github.com/coopdevs/ofn-install/tree/environments/development)
+***
+
 Aprovisionamineto del entorno automático
 --
 
