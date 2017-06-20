@@ -1,6 +1,7 @@
 Los scripts por ahora se encuentran en la rama [`environments/development`](https://github.com/coopdevs/ofn-install/tree/environments/development)
 ***
-
+Creación del entorno automático
+--
 Entramos en el proyecto ofn-install. 
 
 `cd ofn-install`
