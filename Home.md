@@ -9,8 +9,8 @@ La instalación se realizará siguiendo el siguiente esquema:
     * [[Manual | https://github.com/coopdevs/ofn-install/wiki/Creaci%C3%B3n-del-entorno-(Manual)]]
     * [[Automatización | https://github.com/coopdevs/ofn-install/wiki/Creaci%C3%B3n-del-entorno-(Script)]]
 * Aprovisionamiento
-    * [[Manual | https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Manual)]
-    * [[Automatización | https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Script)]
+    * [[Manual | https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Manual)]]
+    * [[Automatización | https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Script)]]
 * [[Levantar Aplicación]]
 
 ***
