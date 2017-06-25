@@ -12,3 +12,9 @@ La instalación se realizará siguiendo el siguiente esquema:
     * [Automatización](https://github.com/coopdevs/ofn-install/wiki/Aprovisionamiento-(Script))
 * [Levantar aplicación](https://github.com/coopdevs/ofn-install/wiki/Levantar-Aplicación)
 
+***
+
+Se ha aportado un documento con los usuarios del sistema y de la base de datos necesarios para la instalación y ejecución de la aplicación.
+
+* [[OFN System & DataBase Users]]
+
