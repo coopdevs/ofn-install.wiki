@@ -47,7 +47,7 @@ admin_password: f00d
 secret_token: 'xxxxxx'
 ```
 Debemos revisar que en el fichero de configuración inventory/dev encontramos la etiqueta lxc con el host que utilizamos:
-* ofn-admin/inventory/host_vars/local.ofn.org/secrets.yml
+* inventory/dev
 ```sh
 [vagrant]
 local_vagrant ansible_ssh_host=127.0.0.1 ansible_ssh_port=2222
