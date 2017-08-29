@@ -4,4 +4,4 @@ To execute run:
 
 `ansible-playbook playbooks/provision.yml --limit=es-prod -e '@../katuma_secrets/production.yml' --ask-vault-pass`
 
-Make sure that the environment used in a limit option is the same as the one used in the extra_vars (-e).
+Make sure that the environment used in a limit option is the same as the one used in the `--extra_vars` (`-e`).
