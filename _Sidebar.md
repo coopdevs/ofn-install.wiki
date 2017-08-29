@@ -6,9 +6,7 @@
 
 ## Development
 
-[[OFN-DevEnv-Quick-Start]]
-
-[[OFN System & DataBase Users]]
+[[OFN-DevEnv-Quick-Start]] - english
 
 [[Preparar instalación]]
 
@@ -23,3 +21,7 @@
 * [[Automatización: provisioning.sh|Aprovisionamiento-(Script)]]
 
 [[Levantar Aplicación]]
+
+## OFN Info
+
+[[OFN System & DataBase Users]]
