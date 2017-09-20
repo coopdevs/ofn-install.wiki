@@ -10,8 +10,18 @@ Estos son los pasos para realizar el aprovisionamiento manual (utilizando Ansibl
 
 `sudo apt install ansible`
 
+1. Debemos copiar el ficheros de secrets del `inventory/host_vars/_example.com/` a tu host_vars, renombrandolo como ´secrets.yml´: 
 
-1. Ejecutamos:
+`cp inventory/host_vars/_example.com/secrets.example.yml inventory/host_vars/local.ofn.org/secrets.yml`
+
+2. Añadimos a la contraseñas del ficheros secrets que acabamos de crear en `inventory/host_vars/local.ofn.org/secrets.yml` , el valor por defecto de la contraseña es `f00d`:
+
+```YAML
+db_password: f00d
+admin_password: f00d
+```
+
+3. Ejecutamos:
 
 `./script/provisioning-dev.sh` 
  
