@@ -4,3 +4,10 @@ En este punto ya tenemos la aplicación instalada con sus dependencias y las bas
  
 Una vez hecho esto podemos entrar desde nuestro navegador a la ruta:
 `local.ofn.org:3000` y si todo ha ido bien, tendremos la aplicación totalmente funcional.
+
+Podemos acceder como `admin` con los siguientes datos:
+
+```
+user: spree@example.com
+password: spree123
+```
